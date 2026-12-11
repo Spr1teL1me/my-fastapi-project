@@ -1,0 +1,6 @@
+.venv/
+.deps/
+.uv-cache/
+.uv-python/
+__pycache__/
+data/
