@@ -17,7 +17,7 @@
 python -m venv .venv
 ```
 
-Для активации в PowerShell выполните `.\.venv\Scripts\Activate.ps1`, в Bash — `source .venv/bin/activate`. Затем установите зависимости.
+Для активации в PowerShell выполните `.\.venv\Scripts\Activate.ps1`, в Bash - `source .venv/bin/activate`. Затем установите зависимости.
 
 ```bash
 python -m pip install -r todo_app/requirements.txt -r shorturl_app/requirements.txt
