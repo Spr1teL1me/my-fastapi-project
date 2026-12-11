@@ -98,11 +98,14 @@ docker push "$hub_login/todo-service:latest"
 docker push "$hub_login/shorturl-service:latest"
 ```
 
-Для запуска опубликованных образов на другом хосте создайте именованные тома и используйте свои имена образов.
+Готовые образы для Linux x86-64 доступны на Docker Hub. Запустите их на хосте с Docker Engine.
+
+- [`spritelime/todo-service:latest`](https://hub.docker.com/r/spritelime/todo-service)
+- [`spritelime/shorturl-service:latest`](https://hub.docker.com/r/spritelime/shorturl-service)
 
 ```bash
 docker volume create todo_data
 docker volume create shorturl_data
-docker run -d --name todo-service -p 8000:80 -v todo_data:/app/data "$hub_login/todo-service:latest"
-docker run -d --name shorturl-service -p 8001:80 -v shorturl_data:/app/data "$hub_login/shorturl-service:latest"
+docker run -d --name todo-service -p 8000:80 -v todo_data:/app/data spritelime/todo-service:latest
+docker run -d --name shorturl-service -p 8001:80 -v shorturl_data:/app/data spritelime/shorturl-service:latest
 ```
